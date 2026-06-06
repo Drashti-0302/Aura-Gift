@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Aura Gift</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Aura Gift</h1>
+
+        <p>Find the perfect gift based on recipient, occasion and budget.</p>
+
+        <select id="recipient">
+            <option value="">Select Recipient</option>
+            <option value="friend">Friend</option>
+            <option value="mother">Mother</option>
+            <option value="father">Father</option>
+            <option value="brother">Brother</option>
+            <option value="sister">Sister</option>
+        </select>
+
+        <select id="occasion">
+            <option value="">Select Occasion</option>
+            <option value="birthday">Birthday</option>
+            <option value="festival">Festival</option>
+            <option value="anniversary">Anniversary</option>
+        </select>
+
+        <select id="budget">
+            <option value="">Select Budget</option>
+            <option value="low">Under ₹500</option>
+            <option value="medium">₹500 - ₹1000</option>
+            <option value="high">₹1000+</option>
+        </select>
+
+        <button onclick="recommendGift()">
+            Recommend Gift
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
